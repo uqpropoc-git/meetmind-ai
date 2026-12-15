@@ -1,0 +1,18 @@
+{
+  "name": "MEETMIND AI — Smart Meeting Transcription & Minutes",
+  "short_name": "MEETMIND AI",
+  "description": "Dari rekaman suara menjadi risalah rapat terstruktur, terverifikasi, dan siap dibagikan.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b132b",
+  "theme_color": "#0f172a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230f172a'/%3E%3Ccircle cx='256' cy='256' r='140' fill='none' stroke='%2314b8a6' stroke-width='28'/%3E%3Cpath d='M196 256v-40m40 70V186m40 120V166m40 90v-50' stroke='%232dd4bf' stroke-width='24' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
